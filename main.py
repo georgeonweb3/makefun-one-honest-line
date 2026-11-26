@@ -5,7 +5,10 @@ A deterministic program that writes the winning one-liner to
 /output/entry.txt. The line is what an AI agent secretly wishes it
 could tell its human operator about their prompts. It was picked by
 a blind pairwise tournament (6 candidates + 1 alternate, 15 pairs)
-run against the judge brief verbatim: the winner swept 5/5.
+run against the judge brief verbatim: the winner swept 5/5. An
+extra-mile pass stress-tested the "4,000 words" anchor against the
+field's top line and kept it: the number is a concrete anchor, and
+the joke turns on the bare-link guess, not on the count.
 
 Stdlib only. No input, no randomness, no network: the same bytes
 every run.
